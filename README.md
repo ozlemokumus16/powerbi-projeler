@@ -1,4 +1,4 @@
-# Power BI Projelerim
+# Power BI Projelerim 
 
 Power BI Desktop ile hazırladığım DAX ölçüleri ve dashboard çalışmaları. Her klasörde bir `.pbix` dosyası bulunur. Veriler dosyaların içine gömülüdür, Power BI Desktop ile doğrudan açılıp incelenebilir.
 
